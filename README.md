@@ -4,7 +4,7 @@
 
 [![tests](https://github.com/draarivpatel-ui/tiger-sense-pulse/actions/workflows/tests.yml/badge.svg)](https://github.com/draarivpatel-ui/tiger-sense-pulse/actions/workflows/tests.yml) · License: MIT · Built for **MLH Global Hack Week: Hacktoberfest (Oct 2026)**
 
-**Dashboard (GitHub Pages):** [aariv.me/tiger-sense-pulse/dashboard.html](https://aariv.me/tiger-sense-pulse/dashboard.html) · **Project summary:** [aariv.me/tiger-sense-pulse/docs/](https://aariv.me/tiger-sense-pulse/docs/) · **Code:** https://github.com/draarivpatel-ui/tiger-sense-pulse
+**Dashboard (GitHub Pages):** [aariv.xyz/tiger-sense-pulse/dashboard.html](https://aariv.xyz/tiger-sense-pulse/dashboard.html) · **Project summary:** [aariv.xyz/tiger-sense-pulse/docs/](https://aariv.xyz/tiger-sense-pulse/docs/) · **Code:** https://github.com/draarivpatel-ui/tiger-sense-pulse
 
 > **Live link:** there is no hosted web app: this is a database project. It runs on your own Tiger Cloud service with `./run.sh`, and `dashboard.html` is a static page it generates. The copy generated from the local test is the one served by GitHub Pages (links above).
 
